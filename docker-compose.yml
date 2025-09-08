@@ -1,0 +1,8 @@
+services:
+  openwrt-guest:
+    build: .
+    image: docker-registry.apps.intra.auston.xyz/streamlit-openwrt-guest:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./devices.yaml:/app/devices.yaml:ro
