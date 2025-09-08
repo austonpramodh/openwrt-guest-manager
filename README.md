@@ -22,6 +22,13 @@ It allows you to:
 
 ---
 
+## 📸 Screenshots
+
+![IMAGE 1](./img/img1.png)
+![IMAGE 1](./img/img2.png)
+
+---
+
 ## 📦 Installation
 
 ### Prerequisites
